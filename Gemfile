@@ -19,7 +19,7 @@ git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 
 # If you need to upgrade/switch Bridgetown versions, change the line below
 # and then run `bundle update bridgetown`
-gem "bridgetown", "~> 2.2.2"
+gem "bridgetown", "~> 2.2.3"
 
 # Uncomment to add file-based dynamic routing to your project:
 # gem "bridgetown-routes", "~> 1.1.0", group: :bridgetown_plugins
@@ -30,7 +30,7 @@ gem "bridgetown", "~> 2.2.2"
 
 # Puma is a Rack-compatible server used by Bridgetown
 # (you can optionally limit this to the "development" group)
-gem "puma", "~> 8.0"
+gem "puma", "~> 8.2"
 
 gem "bridgetown-feed", "~> 4.0"
 
